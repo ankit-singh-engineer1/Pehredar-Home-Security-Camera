@@ -10,7 +10,7 @@
 
 ## Who I am
 
-Pehredar is made by Ankit Singh, an individual developer in India (“I”, “me”). You can write to me at the address under Contact, below.
+Pehredar is made by Ankit Singh, an individual developer in India. You can write to me at the address under Contact, below.
 
 ## How the app works
 
@@ -80,8 +80,4 @@ If the app changes in a way that affects this policy, I will update this page an
 
 ## Contact
 
-Questions or requests: **PUT-YOUR-EMAIL-HERE**
-
-## हिंदी में सार
-
-Pehredar में कोई खाता, विज्ञापन या एनालिटिक्स नहीं है, और मेरा कोई सर्वर नहीं है। तस्वीरें, आवाज़ और रिकॉर्डिंग सिर्फ़ आपके अपने फ़ोनों में रहती हैं और सीधे आपके अपने उपकरणों के बीच जाती हैं। अगर आप “हलचल की सूचना” चालू करते हैं, तो ntfy.sh सेवा के ज़रिए एक छोटा टेक्स्ट संदेश भेजा जाता है, जिसमें कभी तस्वीर नहीं होती। ऐप हटाने पर इसमें सेव सब कुछ मिट जाता है।
+Questions or requests: ankit.singh.engineer1@gmail.com
