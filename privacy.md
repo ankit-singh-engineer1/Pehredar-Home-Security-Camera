@@ -80,4 +80,4 @@ If the app changes in a way that affects this policy, I will update this page an
 
 ## Contact
 
-Questions or requests: ankit.singh.engineer1@gmail.com
+Questions or requests: ankit.singh.dev001@gmail.com
